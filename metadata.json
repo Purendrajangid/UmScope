@@ -1,0 +1,6 @@
+{
+  "name": "UmScope — GSM Signaling Forensics Workbench",
+  "description": "Browser-based 2G/GSM packet capture forensics and security audit workbench for PCAP/PCAPNG analysis, BCD and GSM 7-bit decoding, A5/x ciphering audits, RAND/SRES replay detection, and rogue BTS anomaly fingerprinting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
